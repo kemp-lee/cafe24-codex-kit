@@ -1,0 +1,10 @@
+node_modules/
+.DS_Store
+*.tgz
+.env*
+*.pem
+*.key
+coverage/
+launch/
+docs/readiness-scorecard.md
+docs/external-pr-targets.md

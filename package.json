@@ -1,0 +1,50 @@
+{
+  "name": "cafe24-codex-kit",
+  "version": "0.1.0",
+  "description": "Offline Cafe24 Smart Design skin linter, deployment diff and AGENTS.md starter for Codex",
+  "type": "module",
+  "license": "MIT",
+  "author": "Reframeweb (https://reframeweb.kr)",
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/kemp-lee/cafe24-codex-kit.git"
+  },
+  "homepage": "https://github.com/kemp-lee/cafe24-codex-kit#readme",
+  "bugs": "https://github.com/kemp-lee/cafe24-codex-kit/issues",
+  "engines": {
+    "node": ">=18"
+  },
+  "bin": {
+    "cafe24-codex-kit": "bin/cafe24-codex-kit.js"
+  },
+  "files": [
+    "bin/*.js",
+    "lib/*.js",
+    "examples/sample-skin/**/*.html",
+    "examples/sample-skin/**/*.js",
+    "examples/sample-skin/**/*.css",
+    "README.ko.md",
+    "CHANGELOG.md",
+    "docs/demo-output.txt"
+  ],
+  "scripts": {
+    "test": "node --test",
+    "smoke": "node scripts/smoke.mjs"
+  },
+  "publishConfig": {
+    "access": "public"
+  },
+  "keywords": [
+    "cafe24",
+    "smart-design",
+    "카페24",
+    "스마트디자인",
+    "html",
+    "linter",
+    "cli",
+    "codex",
+    "agents-md",
+    "ecommerce",
+    "skin"
+  ]
+}

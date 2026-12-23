@@ -1,0 +1,7 @@
+js/shop.js:1  warning  debug  Review this debug marker before release.
+layout/basic/layout.html:1  warning  meta  Add a nonempty og:image meta tag.
+layout/basic/layout.html:4  warning  zoom  Allow pinch zoom. Remove viewport scale restrictions.
+order/basket.html:1  error  module-format  Use one quoted module such as module="product_detail".
+product/detail.html:2  error  missing-path  Restore product/price.html or correct the path.
+product/detail.html:4  warning  duplicate  Remove repeated @css for css/base.css.
+8 files | 2 errors | 4 warnings
