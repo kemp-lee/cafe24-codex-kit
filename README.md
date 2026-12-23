@@ -1,20 +1,34 @@
 # cafe24-codex-kit
 
+[![npm version](https://img.shields.io/npm/v/cafe24-codex-kit)](https://www.npmjs.com/package/cafe24-codex-kit)
+[![CI](https://github.com/kemp-lee/cafe24-codex-kit/actions/workflows/ci.yml/badge.svg?branch=main)](https://github.com/kemp-lee/cafe24-codex-kit/actions/workflows/ci.yml)
+![Node 18+](https://img.shields.io/badge/node-%3E%3D18-276749)
+[![MIT](https://img.shields.io/badge/license-MIT-222)](LICENSE)
+
+[한국어](README.ko.md) · [Research](docs/research.md) · [Contribute](CONTRIBUTING.md)
+
 Find broken Cafe24 Smart Design imports and see which storefront pages to preview after a shared file changes.
 
 ```sh
-npx cafe24-codex-kit@0.1.0 check ./skin
+npx cafe24-codex-kit check ./skin
 ```
 
-The command above requires the npm release. **Try it from a checkout now** with `node bin/cafe24-codex-kit.js check examples/sample-skin`. Zero runtime dependencies. The scanner works offline.
+![The sample check reports 2 errors and 4 warnings. Changing base.css affects the home page, layout and product detail page.](docs/demo.svg)
 
-![Node 18+](https://img.shields.io/badge/node-%3E%3D18-276749)
-![MIT](https://img.shields.io/badge/license-MIT-222)
-[한국어](README.ko.md) · [Research](docs/research.md) · [Contribute](CONTRIBUTING.md)
+Replace `./skin` with your skin root. The scanner runs offline with zero runtime dependencies.
 
-A product page can still be valid HTML after an editor moves `price.html`. Cafe24 loads that fragment through `<!--@import(./price.html)-->`, which looks like a comment to most HTML tools. Run this check on the skin root while the change is still in Git.
+A product page can still be valid HTML after an editor moves `price.html`. Cafe24 loads that fragment through `<!--@import(./price.html)-->`, which looks like a comment to most HTML tools.
 
-## Try the deliberately broken sample
+## Try the sample from a checkout
+
+```sh
+node bin/cafe24-codex-kit.js check examples/sample-skin
+```
+
+The sample has a missing price fragment and an empty module attribute. Expect 2 errors, 4 warnings and exit code 1.
+
+<details>
+<summary>Show check output</summary>
 
 ```text
 js/shop.js:1  warning  debug  Review this debug marker before release.
@@ -25,6 +39,8 @@ product/detail.html:2  error  missing-path  Restore product/price.html or correc
 product/detail.html:4  warning  duplicate  Remove repeated @css for css/base.css.
 8 files | 2 errors | 4 warnings
 ```
+
+</details>
 
 | Command | What it does |
 | --- | --- |
@@ -43,6 +59,9 @@ echo 'body { color: #333; }' > "$work/after/css/base.css"
 node bin/cafe24-codex-kit.js diff-map examples/sample-skin "$work/after"
 ```
 
+<details>
+<summary>Show diff-map output</summary>
+
 ```text
 +0 added  -0 deleted  ~1 modified
 css/ +0 -0 ~1
@@ -52,6 +71,8 @@ Unchanged templates to preview
   layout/basic/layout.html
   product/detail.html
 ```
+
+</details>
 
 The home page inherits the stylesheet through the layout. The product page also references it directly. The map follows static links in both snapshots, including deleted files. Runtime links and CSS imports can affect other pages. Still preview critical flows.
 

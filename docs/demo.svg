@@ -1,0 +1,33 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1120" height="636" viewBox="0 0 1120 636" role="img" aria-labelledby="title description">
+  <title id="title">cafe24-codex-kit · check and diff-map</title>
+  <desc id="description">The sample skin contains two errors and four warnings. Editing css/base.css affects the home page, shared layout and product detail page.</desc>
+  <rect x="0.5" y="0.5" width="1119" height="635" rx="16" fill="#0d121b" stroke="#303b4d"/>
+  <path d="M1 54V16A15 15 0 0 1 16 1H1104A15 15 0 0 1 1119 16V54Z" fill="#161e2b"/>
+  <path d="M1 54.5h1118M30 344.5h1060" stroke="#293344"/>
+  <circle cx="30" cy="27" r="6.5" fill="#ff706b"/>
+  <circle cx="52" cy="27" r="6.5" fill="#f8c253"/>
+  <circle cx="74" cy="27" r="6.5" fill="#55d68b"/>
+  <g font-family="Menlo, Consolas, 'Liberation Mono', 'DejaVu Sans Mono', monospace" font-size="18" fill="#c6d2e2" xml:space="preserve">
+    <text x="560" y="33" font-size="17" text-anchor="middle" fill="#b8c6d9">cafe24-codex-kit</text>
+    <text x="30" y="94"><tspan fill="#75dfca" font-weight="bold">$ </tspan><tspan fill="#92a2b9">npx </tspan><tspan fill="#edf3fc" font-weight="bold">cafe24-codex-kit </tspan><tspan fill="#75dfca" font-weight="bold">check</tspan><tspan fill="#edf3fc"> ./skin</tspan></text>
+    <circle cx="1015" cy="88" r="4.5" fill="#ff8785"/>
+    <text x="1090" y="93" font-size="16" text-anchor="end" fill="#92a2b9">exit 1</text>
+    <text x="30" y="132"><tspan fill="#edf3fc">js/shop.js:1</tspan><tspan fill="#ffd080" font-weight="bold">  warning</tspan><tspan fill="#c5b3fc">  debug</tspan><tspan fill="#c6d2e2">  Review this debug marker before release.</tspan></text>
+    <text x="30" y="161"><tspan fill="#edf3fc">layout/basic/layout.html:1</tspan><tspan fill="#ffd080" font-weight="bold">  warning</tspan><tspan fill="#c5b3fc">  meta</tspan><tspan fill="#c6d2e2">  Add a nonempty og:image meta tag.</tspan></text>
+    <text x="30" y="190"><tspan fill="#edf3fc">layout/basic/layout.html:4</tspan><tspan fill="#ffd080" font-weight="bold">  warning</tspan><tspan fill="#c5b3fc">  zoom</tspan><tspan fill="#c6d2e2">  Allow pinch zoom. Remove viewport scale restrictions.</tspan></text>
+    <text x="30" y="219"><tspan fill="#edf3fc">order/basket.html:1</tspan><tspan fill="#ff8785" font-weight="bold">  error</tspan><tspan fill="#c5b3fc">  module-format</tspan><tspan fill="#c6d2e2">  Use one quoted module such as module="product_detail".</tspan></text>
+    <text x="30" y="248"><tspan fill="#edf3fc">product/detail.html:2</tspan><tspan fill="#ff8785" font-weight="bold">  error</tspan><tspan fill="#c5b3fc">  missing-path</tspan><tspan fill="#c6d2e2">  Restore product/price.html or correct the path.</tspan></text>
+    <text x="30" y="277"><tspan fill="#edf3fc">product/detail.html:4</tspan><tspan fill="#ffd080" font-weight="bold">  warning</tspan><tspan fill="#c5b3fc">  duplicate</tspan><tspan fill="#c6d2e2">  Remove repeated @css for css/base.css.</tspan></text>
+    <text x="30" y="314"><tspan fill="#edf3fc" font-weight="bold">8 files</tspan><tspan fill="#92a2b9"> | </tspan><tspan fill="#ff8785" font-weight="bold">2 errors</tspan><tspan fill="#92a2b9"> | </tspan><tspan fill="#ffd080" font-weight="bold">4 warnings</tspan></text>
+    <text x="30" y="385"><tspan fill="#75dfca" font-weight="bold">$ </tspan><tspan fill="#92a2b9">npx </tspan><tspan fill="#edf3fc" font-weight="bold">cafe24-codex-kit </tspan><tspan fill="#75dfca" font-weight="bold">diff-map</tspan><tspan fill="#edf3fc"> ./before ./skin</tspan></text>
+    <circle cx="1015" cy="379" r="4.5" fill="#80e4a8"/>
+    <text x="1090" y="384" font-size="16" text-anchor="end" fill="#92a2b9">exit 0</text>
+    <text x="30" y="422"><tspan fill="#80e4a8">+0</tspan><tspan fill="#c6d2e2"> added</tspan><tspan fill="#c6d2e2">  </tspan><tspan fill="#ff8785">-0</tspan><tspan fill="#c6d2e2"> deleted</tspan><tspan fill="#c6d2e2">  </tspan><tspan fill="#ffd080">~1</tspan><tspan fill="#c6d2e2"> modified</tspan></text>
+    <text x="30" y="450"><tspan fill="#a3cdfb">css/</tspan><tspan fill="#c6d2e2"> </tspan><tspan fill="#80e4a8">+0</tspan><tspan fill="#c6d2e2"> </tspan><tspan fill="#ff8785">-0</tspan><tspan fill="#c6d2e2"> </tspan><tspan fill="#ffd080">~1</tspan></text>
+    <text x="30" y="478"><tspan fill="#ffd080">  modified </tspan><tspan fill="#edf3fc">css/base.css</tspan></text>
+    <text x="30" y="516"><tspan fill="#75dfca">Unchanged templates to preview</tspan></text>
+    <text x="30" y="544"><tspan fill="#edf3fc">  index.html</tspan></text>
+    <text x="30" y="572"><tspan fill="#edf3fc">  layout/basic/layout.html</tspan></text>
+    <text x="30" y="600"><tspan fill="#edf3fc">  product/detail.html</tspan></text>
+  </g>
+</svg>
